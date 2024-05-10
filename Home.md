@@ -1,11 +1,11 @@
-Node Class Definition:
+**0. Node Class Definition:**
 ```kotlin
 class ListNode(var `val`: Int) {
     var next: ListNode? = null
 }
 ```
 
-Create a Linked List:
+**1. Create a Linked List:**
 ```kotlin
 fun createLinkedList(arr: IntArray): ListNode? {
     val dummy = ListNode(0)
@@ -18,7 +18,7 @@ fun createLinkedList(arr: IntArray): ListNode? {
 }
 ```
 
-Print Linked List:
+**2. Print Linked List:**
 ```kotlin
 fun printLinkedList(head: ListNode?) {
     var current = head
@@ -29,7 +29,7 @@ fun printLinkedList(head: ListNode?) {
 }
 ```
 
-Get Length of Linked List:
+**3. Get Length of Linked List:**
 ```kotlin
 fun getLength(head: ListNode?): Int {
     var length = 0
@@ -42,9 +42,7 @@ fun getLength(head: ListNode?): Int {
 }
 ```
 
-Insert at Beginning:
-kotlin
-Copy code
+**4. Insert at Beginning:**
 fun insertAtBeginning(head: ListNode?, value: Int): ListNode {
     val newNode = ListNode(value)
     newNode.next = head
@@ -52,7 +50,7 @@ fun insertAtBeginning(head: ListNode?, value: Int): ListNode {
 }
 ```
 
-Insert at End:
+**5. Insert at End:**
 ```kotlin
 fun insertAtEnd(head: ListNode?, value: Int): ListNode {
     val newNode = ListNode(value)
@@ -66,7 +64,7 @@ fun insertAtEnd(head: ListNode?, value: Int): ListNode {
 }
 ```
 
-Insert at Position:
+**6. Insert at Position:**
 ```kotlin
 fun insertAtPosition(head: ListNode?, value: Int, position: Int): ListNode? {
     if (position < 0) return head
@@ -85,14 +83,14 @@ fun insertAtPosition(head: ListNode?, value: Int, position: Int): ListNode? {
 }
 ```
 
-Delete at Beginning:
+**7. Delete at Beginning:**
 ```kotlin
 fun deleteAtBeginning(head: ListNode?): ListNode? {
     return head?.next
 }
 ```
 
-Delete at End:
+**8. Delete at End:**
 ```kotlin
 fun deleteAtEnd(head: ListNode?): ListNode? {
     if (head?.next == null) return null
@@ -107,7 +105,7 @@ fun deleteAtEnd(head: ListNode?): ListNode? {
 }
 ```
 
-Delete at Position:
+**9. Delete at Position:**
 ```kotlin
 fun deleteAtPosition(head: ListNode?, position: Int): ListNode? {
     if (head == null || position < 0) return head
@@ -126,7 +124,7 @@ fun deleteAtPosition(head: ListNode?, position: Int): ListNode? {
 }
 ```
 
-Search in Linked List:
+**10. Search in Linked List:**
 ```kotlin
 fun search(head: ListNode?, target: Int): Boolean {
     var current = head
@@ -138,7 +136,7 @@ fun search(head: ListNode?, target: Int): Boolean {
 }
 ```
 
-Get Nth Node in Linked List:
+**11. Get Nth Node in Linked List:**
 ```kotlin
 fun getNthNode(head: ListNode?, n: Int): ListNode? {
     var current = head
@@ -152,7 +150,7 @@ fun getNthNode(head: ListNode?, n: Int): ListNode? {
 }
 ```
 
-Get Middle Node of Linked List:
+**12. Get Middle Node of Linked List:**
 ```kotlin
 fun getMiddleNode(head: ListNode?): ListNode? {
     var slow = head
@@ -165,7 +163,7 @@ fun getMiddleNode(head: ListNode?): ListNode? {
 }
 ```
 
-Check if Linked List is Palindrome:
+**13. Check if Linked List is Palindrome:**
 ```kotlin
 fun isPalindrome(head: ListNode?): Boolean {
     val stack = Stack<Int>()
@@ -183,7 +181,7 @@ fun isPalindrome(head: ListNode?): Boolean {
 }
 ```
 
-Reverse Linked List (Iterative):
+**14. Reverse Linked List (Iterative):**
 ```kotlin
 fun reverseListIterative(head: ListNode?): ListNode? {
     var prev: ListNode? = null
@@ -197,7 +195,7 @@ fun reverseListIterative(head: ListNode?): ListNode? {
     return prev
 }
 
-Reverse Linked List (Recursive):
+**15. Reverse Linked List (Recursive):**
 ```kotlin
 fun reverseListRecursive(head: ListNode?): ListNode? {
     if (head?.next == null) return head
@@ -208,7 +206,7 @@ fun reverseListRecursive(head: ListNode?): ListNode? {
 }
 ```
 
-Merge Two Sorted Lists:
+**16. Merge Two Sorted Lists:**
 ```kotlin
 fun mergeTwoLists(l1: ListNode?, l2: ListNode?): ListNode? {
     var dummy = ListNode(0)
@@ -231,7 +229,7 @@ fun mergeTwoLists(l1: ListNode?, l2: ListNode?): ListNode? {
 }
 ```
 
-Remove Duplicates from Sorted List:
+**17. Remove Duplicates from Sorted List:**
 ```kotlin
 fun deleteDuplicates(head: ListNode?): ListNode? {
     var current = head
@@ -246,7 +244,7 @@ fun deleteDuplicates(head: ListNode?): ListNode? {
 }
 ```
 
-Rotate List Right by k Places:
+**18. Rotate List Right by k Places:**
 ```kotlin
 fun rotateRight(head: ListNode?, k: Int): ListNode? {
     if (head == null || k == 0) return head
@@ -267,7 +265,7 @@ fun rotateRight(head: ListNode?, k: Int): ListNode? {
 }
 ```
 
-Swap Nodes in Pairs:
+**19. Swap Nodes in Pairs:**
 ```kotlin
 fun swapPairs(head: ListNode?): ListNode? {
     val dummy = ListNode(0)
@@ -285,7 +283,7 @@ fun swapPairs(head: ListNode?): ListNode? {
 }
 ```
 
-Add Two Numbers Represented as Linked Lists:
+**20. Add Two Numbers Represented as Linked Lists:**
 ```kotlin
 fun addTwoNumbers(l1: ListNode?, l2: ListNode?): ListNode? {
     var carry = 0
@@ -310,7 +308,7 @@ fun addTwoNumbers(l1: ListNode?, l2: ListNode?): ListNode? {
 }
 ```
 
-Intersection of Two Linked Lists:
+**21. Intersection of Two Linked Lists:**
 ```kotlin
 fun getIntersectionNode(headA: ListNode?, headB: ListNode?): ListNode? {
     var p1 = headA
@@ -323,7 +321,7 @@ fun getIntersectionNode(headA: ListNode?, headB: ListNode?): ListNode? {
 }
 ```
 
-Detect a Cycle in Linked List:
+**22. Detect a Cycle in Linked List:**
 ```kotlin
 fun hasCycle(head: ListNode?): Boolean {
     var slow = head
@@ -337,7 +335,7 @@ fun hasCycle(head: ListNode?): Boolean {
 }
 ```
 
-Detect Cycle Start Node:
+**23. Detect Cycle Start Node:**
 ```kotlin
 fun detectCycleStart(head: ListNode?): ListNode? {
     var slow = head
@@ -361,7 +359,7 @@ fun detectCycleStart(head: ListNode?): ListNode? {
 }
 ```
 
-Remove Nth Node From End of List:
+**24. Remove Nth Node From End of List:**
 ```kotlin
 fun removeNthFromEnd(head: ListNode?, n: Int): ListNode? {
     val dummy = ListNode(0)
@@ -383,7 +381,7 @@ fun removeNthFromEnd(head: ListNode?, n: Int): ListNode? {
 }
 ```
 
-Partition List Around a Value:
+**25. Partition List Around a Value:**
 ```kotlin
 fun partition(head: ListNode?, x: Int): ListNode? {
     var lessHead: ListNode? = ListNode(0)
@@ -407,7 +405,7 @@ fun partition(head: ListNode?, x: Int): ListNode? {
 }
 ```
 
-Clone a Linked List with Random Pointers:
+**26. Clone a Linked List with Random Pointers:**
 ```kotlin
 fun copyRandomList(head: ListNode?): ListNode? {
     val map = HashMap<ListNode, ListNode>()
@@ -428,7 +426,7 @@ fun copyRandomList(head: ListNode?): ListNode? {
 }
 ```
 
-Flatten a Multilevel Doubly Linked List:
+**27. Flatten a Multilevel Doubly Linked List:**
 ```kotlin
 class Node(var `val`: Int) {
     var prev: Node? = null
@@ -459,7 +457,7 @@ fun flatten(head: Node?): Node? {
 }
 ```
 
-Sort a Linked List (Merge Sort):
+**28. Sort a Linked List (Merge Sort):**
 ```kotlin
 fun sortList(head: ListNode?): ListNode? {
     if (head?.next == null) return head
@@ -485,7 +483,7 @@ fun merge(left: ListNode?, right: ListNode?): ListNode? {
 }
 ```
 
-Reverse Nodes in k-Group:
+**29. Reverse Nodes in k-Group:**
 ```kotlin
 fun reverseKGroup(head: ListNode?, k: Int): ListNode? {
     var current = head
@@ -508,7 +506,7 @@ fun reverseKGroup(head: ListNode?, k: Int): ListNode? {
 }
 ```
 
-Remove Duplicates from Unsorted List:
+**30. Remove Duplicates from Unsorted List:**
 ```kotlin
 fun removeDuplicatesUnsorted(head: ListNode?): ListNode? {
     val set = HashSet<Int>()
@@ -527,7 +525,7 @@ fun removeDuplicatesUnsorted(head: ListNode?): ListNode? {
 }
 ```
 
-Rotate List Left by k Places:
+**31. Rotate List Left by k Places:**
 ```kotlin
 fun rotateLeft(head: ListNode?, k: Int): ListNode? {
     if (head == null || k == 0) return head
@@ -547,7 +545,7 @@ fun rotateLeft(head: ListNode?, k: Int): ListNode? {
 }
 ```
 
-Reverse Linked List in Group of Size k:
+**32. Reverse Linked List in Group of Size k:**
 ```kotlin
 fun reverseInGroup(head: ListNode?, k: Int): ListNode? {
     var current = head
@@ -568,7 +566,7 @@ fun reverseInGroup(head: ListNode?, k: Int): ListNode? {
 }
 ```
 
-Merge k Sorted Lists:
+**33. Merge k Sorted Lists:**
 ```kotlin
 fun mergeKLists(lists: Array<ListNode?>): ListNode? {
     if (lists.isEmpty()) return null
@@ -583,7 +581,7 @@ fun mergeKLists(lists: Array<ListNode?>): ListNode? {
 }
 ```
 
-Reorder List:
+**34. Reorder List:**
 ```kotlin
 fun reorderList(head: ListNode?) {
     if (head?.next == null) return
@@ -618,7 +616,7 @@ fun reorderList(head: ListNode?) {
 }
 ```
 
-Delete Nodes with Greater Value on Right Side:
+**35. Delete Nodes with Greater Value on Right Side:**
 ```kotlin
 fun deleteNodesWithGreaterValuesOnRight(head: ListNode?): ListNode? {
     var current = reverseListIterative(head)
@@ -638,7 +636,7 @@ fun deleteNodesWithGreaterValuesOnRight(head: ListNode?): ListNode? {
 }
 ```
 
-Split Linked List in Parts:
+**36. Split Linked List in Parts:**
 ```kotlin
 fun splitListToParts(root: ListNode?, k: Int): Array<ListNode?> {
     var length = 0
@@ -664,7 +662,7 @@ fun splitListToParts(root: ListNode?, k: Int): Array<ListNode?> {
 }
 ```
 
-Add Two Numbers II:
+**37. Add Two Numbers II:**
 ```kotlin
 fun addTwoNumbersII(l1: ListNode?, l2: ListNode?): ListNode? {
     var stack1 = Stack<Int>()
@@ -694,7 +692,7 @@ fun addTwoNumbersII(l1: ListNode?, l2: ListNode?): ListNode? {
 }
 ```
 
-Odd Even Linked List:
+**38. Odd Even Linked List:**
 ```kotlin
 fun oddEvenList(head: ListNode?): ListNode? {
     if (head?.next == null) return head
@@ -712,7 +710,7 @@ fun oddEvenList(head: ListNode?): ListNode? {
 }
 ```
 
-Remove Zero Sum Consecutive Nodes from Linked List:
+**39. Remove Zero Sum Consecutive Nodes from Linked List:**
 ```kotlin
 fun removeZeroSumSublists(head: ListNode?): ListNode? {
     val dummy = ListNode(0)
@@ -740,7 +738,7 @@ fun removeZeroSumSublists(head: ListNode?): ListNode? {
 }
 ```
 
-Reverse Alternate K Nodes in a Linked List:
+**40. Reverse Alternate K Nodes in a Linked List:**
 ```kotlin
 fun reverseAlternateKNodes(head: ListNode?, k: Int): ListNode? {
     var current = head
@@ -770,7 +768,7 @@ fun reverseAlternateKNodes(head: ListNode?, k: Int): ListNode? {
 }
 ```
 
-Insertion Sort on Linked List:
+**41. Insertion Sort on Linked List:**
 ```kotlin
 fun insertionSortList(head: ListNode?): ListNode? {
     val dummy = ListNode(0)
@@ -791,7 +789,7 @@ fun insertionSortList(head: ListNode?): ListNode? {
 }
 ```
 
-Reverse Nodes in Each Group of Size k:
+**42. Reverse Nodes in Each Group of Size k:**
 ```kotlin
 fun reverseKGroup(head: ListNode?, k: Int): ListNode? {
     var current = head
@@ -815,7 +813,7 @@ fun reverseKGroup(head: ListNode?, k: Int): ListNode? {
 }
 ```
 
-Swap Nodes in Pairs (Recursive):
+**43. Swap Nodes in Pairs (Recursive):**
 ```kotlin
 fun swapPairsRecursive(head: ListNode?): ListNode? {
     if (head?.next == null) return head
@@ -826,7 +824,7 @@ fun swapPairsRecursive(head: ListNode?): ListNode? {
 }
 ```
 
-Split Linked List into Two Halves:
+**44. Split Linked List into Two Halves:**
 ```kotlin
 fun splitListIntoTwoHalves(head: ListNode?): Array<ListNode?> {
     var slow = head
@@ -842,7 +840,7 @@ fun splitListIntoTwoHalves(head: ListNode?): Array<ListNode?> {
 }
 ```
 
-Intersection of Two Linked Lists (Hashing):
+**45. Intersection of Two Linked Lists (Hashing):**
 ```kotlin
 fun getIntersectionNodeHashing(headA: ListNode?, headB: ListNode?): ListNode? {
     val set = HashSet<ListNode>()
@@ -860,7 +858,7 @@ fun getIntersectionNodeHashing(headA: ListNode?, headB: ListNode?): ListNode? {
 }
 ```
 
-Intersection of Two Linked Lists (Two Pointers):
+**46. Intersection of Two Linked Lists (Two Pointers):**
 ```kotlin
 fun getIntersectionNodePointers(headA: ListNode?, headB: ListNode?): ListNode? {
     var p1 = headA
@@ -873,7 +871,7 @@ fun getIntersectionNodePointers(headA: ListNode?, headB: ListNode?): ListNode? {
 }
 ```
 
-Remove Nth Node From End of List (One Pass):
+**47. Remove Nth Node From End of List (One Pass):**
 ```kotlin
 fun removeNthFromEndOnePass(head: ListNode?, n: Int): ListNode? {
     val dummy = ListNode(0)
@@ -895,7 +893,7 @@ fun removeNthFromEndOnePass(head: ListNode?, n: Int): ListNode? {
 }
 ```
 
-Reverse Even Nodes in a Linked List:
+**48. Reverse Even Nodes in a Linked List:**
 ```kotlin
 fun reverseEvenNodes(head: ListNode?): ListNode? {
     var even: ListNode? = head?.next
@@ -919,7 +917,7 @@ fun reverseEvenNodes(head: ListNode?): ListNode? {
 }
 ```
 
-Remove Middle Node of a Linked List:
+**49. Remove Middle Node of a Linked List:**
 ```kotlin
 fun removeMiddleNode(head: ListNode?): ListNode? {
     if (head?.next == null) return null // list has 0 or 1 nodes
