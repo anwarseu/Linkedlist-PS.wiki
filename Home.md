@@ -195,6 +195,7 @@ fun reverseListIterative(head: ListNode?): ListNode? {
     }
     return prev
 }
+```
 
 **15. Reverse Linked List (Recursive):**
 ```kotlin
