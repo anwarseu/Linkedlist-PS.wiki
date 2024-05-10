@@ -43,6 +43,7 @@ fun getLength(head: ListNode?): Int {
 ```
 
 **4. Insert at Beginning:**
+```kotlin
 fun insertAtBeginning(head: ListNode?, value: Int): ListNode {
     val newNode = ListNode(value)
     newNode.next = head
@@ -433,7 +434,6 @@ class Node(var `val`: Int) {
     var next: Node? = null
     var child: Node? = null
 }
-```
 
 fun flatten(head: Node?): Node? {
     var current = head
@@ -468,7 +468,6 @@ fun sortList(head: ListNode?): ListNode? {
     var right = sortList(nextToMiddle)
     return merge(left, right)
 }
-```
 
 fun merge(left: ListNode?, right: ListNode?): ListNode? {
     if (left == null) return right
